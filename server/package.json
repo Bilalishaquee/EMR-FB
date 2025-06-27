@@ -26,7 +26,12 @@
   "engines": {
     "node": ">=18.0.0"
   },
-  "keywords": ["emr", "medical", "express", "backend"],
+  "keywords": [
+    "emr",
+    "medical",
+    "express",
+    "backend"
+  ],
   "author": "Your Name",
   "license": "MIT"
 }
